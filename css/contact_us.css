@@ -1,0 +1,50 @@
+body {
+    background-color: #DED8CC;
+    font-family: 'Outfit', sans-serif;
+}
+
+.custom-navbar {
+    background-color: #9A3325;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.navbar-brand {
+    font-size: 24px;
+    padding-left: 20px;
+}
+
+.home-link a {
+    background-color: rgba(255, 255, 255, 0.15); 
+    border-radius: 5px; 
+    font-weight: 500;
+}
+
+.navbar-nav .nav-link {
+    color: white; 
+    padding-left: 16px;
+    padding-right: 16px;
+}
+
+.hero-section {
+    background-color: #49130c;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+    margin-bottom: 40px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.card-custom {
+    border: 1px solid #dee2e6;
+}
+.card-custom:hover {
+    border-color: #9A3325;
+}
+
+.footer {
+    background-color: white;
+    border-top: 1px solid #e9ecef;
+    padding: 15px 0;
+    margin-top: 50px;
+}

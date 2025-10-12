@@ -1,0 +1,128 @@
+body {
+    background-color: #DED8CC;
+    font-family: 'Outfit', sans-serif;
+}
+
+.custom-navbar {
+    background-color: #9A3325;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.navbar-brand {
+    font-size: 24px;
+    padding-left: 20px;
+}
+
+.home-link a {
+    background-color: rgba(255, 255, 255, 0.15); 
+    border-radius: 5px; 
+    font-weight: 500;
+}
+
+.navbar-nav .nav-link {
+    color: white; 
+    padding-left: 16px;
+    padding-right: 16px;
+}
+
+.content-container {
+    max-width: 1000px;
+    margin-top: 30px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding-bottom: 20px;
+}
+
+.header-bg {
+    background-color: #9A3325;
+    color: white;
+    padding: 20px 0;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+}
+
+.section-header {
+    color: #9A3325;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.menu-item-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    padding: 10px;
+    border-bottom: 1px solid #eee; 
+}
+
+.menu-image {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 4px;
+    margin-right: 15px;
+    border: 1px solid #ccc;
+}
+
+.menu-details {
+    flex-grow: 1;
+}
+
+.menu-price {
+    font-weight: bold;
+    color: #9A3325;
+    white-space: nowrap;
+    min-width: 80px;
+    text-align: right;
+}
+
+.btn-primary {
+    background-color: #9A3325; /* Primary Color */
+    border-color: #9A3325;
+    transition: background-color 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #75291d;
+    border-color: #75291d;
+}
+
+#order-summary-box {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 30px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    border: 1px solid #ddd;
+}
+
+#order-summary-box h4 {
+    color: #6D4C41;
+    margin-bottom: 15px;
+}
+
+#result {
+    white-space: pre-wrap; 
+    min-height: 80px;
+    font-size: 1.1rem;
+    color: #212529;
+    line-height: 1.6;
+}
+
+.back-to-home {
+    background-color: #A1887F;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    margin-top: 20px;
+    display: inline-block;
+    transition: background-color 0.3s;
+}
+
+.back-to-home:hover {
+    background-color: #6D4C41;
+    color: white;
+}
